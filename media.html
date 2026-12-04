@@ -40,12 +40,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <header>
   <div class="logo">
-    <img src="images/Dmension_logo.png" alt="Dmension - AEVA's Distributor">
+    <img src="images/Dmension_logo.png" alt="Dmension - Aeva · MicroVision Distributor">
   </div>
   <button class="nav-toggle" aria-label="메뉴 열기" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
   <nav id="nav">
     <a href="index.html">Home</a>
-    <a href="products.html">Products</a>
+    <div class="nav-dropdown">
+      <a href="products.html">Products</a>
+      <button type="button" class="nav-sub-toggle" aria-label="제품 메뉴 펼치기" aria-expanded="false"></button>
+      <div class="nav-submenu">
+        <div class="nav-col">
+          <span class="nav-group">Aeva · FMCW</span>
+          <a href="products.html#atlas">Atlas™</a>
+          <a href="products.html#atlas-ultra">Atlas™ Ultra</a>
+          <a href="products.html#eve-1">Eve™ 1</a>
+        </div>
+        <div class="nav-col">
+          <span class="nav-group">MicroVision · ToF</span>
+          <a href="products-microvision.html#movia">MOVIA™ Series</a>
+          <a href="products-microvision.html#iris">IRIS</a>
+          <a href="products-microvision.html#halo">HALO</a>
+        </div>
+      </div>
+    </div>
     <a href="media.html" class="active">Media</a>
     <a href="features.html">Features</a>
     <a href="https://scenes.aeva.com/" target="_blank" rel="noopener">Aevascenes</a>
@@ -119,7 +136,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <footer>
-  <div class="logo"><img src="images/Dmension_logo_light.png" alt="Dmension"></div>
+  <div class="logo"><img src="images/Dmension_logo.png" alt="Dmension"></div>
   <div class="copy">Copyright © 2026 Dmension Inc. All rights reserved.</div>
 </footer>
 

@@ -21,7 +21,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contact | Dmension - FMCW LiDAR Experts in Korea</title>
-<meta name="description" content="Aeva FMCW 4D LiDAR 제품 및 기술지원 문의를 남겨주세요. 담당자가 영업일 1~2일 이내에 연락드립니다.">
+<meta name="description" content="Aeva FMCW 4D LiDAR · MicroVision ToF LiDAR 제품 및 기술지원 문의를 남겨주세요. 담당자가 영업일 1~2일 이내에 연락드립니다.">
 <link rel="icon" href="favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">
@@ -40,12 +40,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <header>
   <div class="logo">
-    <img src="images/Dmension_logo.png" alt="Dmension - AEVA's Distributor">
+    <img src="images/Dmension_logo.png" alt="Dmension - Aeva · MicroVision Distributor">
   </div>
   <button class="nav-toggle" aria-label="메뉴 열기" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
   <nav id="nav">
     <a href="index.html">Home</a>
-    <a href="products.html">Products</a>
+    <div class="nav-dropdown">
+      <a href="products.html">Products</a>
+      <button type="button" class="nav-sub-toggle" aria-label="제품 메뉴 펼치기" aria-expanded="false"></button>
+      <div class="nav-submenu">
+        <div class="nav-col">
+          <span class="nav-group">Aeva · FMCW</span>
+          <a href="products.html#atlas">Atlas™</a>
+          <a href="products.html#atlas-ultra">Atlas™ Ultra</a>
+          <a href="products.html#eve-1">Eve™ 1</a>
+        </div>
+        <div class="nav-col">
+          <span class="nav-group">MicroVision · ToF</span>
+          <a href="products-microvision.html#movia">MOVIA™ Series</a>
+          <a href="products-microvision.html#iris">IRIS</a>
+          <a href="products-microvision.html#halo">HALO</a>
+        </div>
+      </div>
+    </div>
     <a href="media.html">Media</a>
     <a href="features.html">Features</a>
     <a href="https://scenes.aeva.com/" target="_blank" rel="noopener">Aevascenes</a>
@@ -55,7 +72,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <section class="page-hero">
   <span class="eyebrow">Get in Touch</span>
-  <h1>AEVA 제품 및 서비스 문의,<br><span>기술지원</span> 상담</h1>
+  <h1>Aeva · MicroVision 제품 및 서비스 문의,<br><span>기술지원</span> 상담</h1>
   <p>제품 도입, 기술 지원, 파트너십 관련 문의는 아래 양식으로 남겨주세요. 담당자가 영업일 1~2일 이내에 확인 후 연락드립니다.</p>
 </section>
 
@@ -84,7 +101,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="ico">◎</div>
           <div>
             <div class="label">Company</div>
-            <div class="value">Dmension Inc., Ltd — Aeva's Official Distributor</div>
+            <div class="value">Dmension Inc., Ltd — Aeva · MicroVision Authorized Distributor</div>
           </div>
         </div>
       </div>
@@ -121,9 +138,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <label for="product">관심 제품</label>
         <select id="product" name="product">
           <option value="">선택 안 함</option>
-          <option value="atlas">Atlas™</option>
-          <option value="atlas-ultra">Atlas™ Ultra</option>
-          <option value="eve-1">Eve™ 1</option>
+          <optgroup label="Aeva · FMCW">
+            <option value="atlas">Atlas™</option>
+            <option value="atlas-ultra">Atlas™ Ultra</option>
+            <option value="eve-1">Eve™ 1</option>
+          </optgroup>
+          <optgroup label="MicroVision · ToF">
+            <option value="movia">MOVIA™</option>
+            <option value="iris">IRIS</option>
+            <option value="halo">HALO</option>
+          </optgroup>
           <option value="other">기타 / 미정</option>
         </select>
       </div>
@@ -139,7 +163,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <footer>
-  <div class="logo"><img src="images/Dmension_logo_light.png" alt="Dmension"></div>
+  <div class="logo"><img src="images/Dmension_logo.png" alt="Dmension"></div>
   <div class="copy">Copyright © 2026 Dmension Inc. All rights reserved.</div>
 </footer>
 

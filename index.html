@@ -20,8 +20,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dmension | FMCW LiDAR Experts in Korea</title>
-<meta name="description" content="Dmension은 Aeva의 공식 국내 유통사로, FMCW 4D LiDAR 기술과 제품을 소개합니다.">
+<title>Dmension | FMCW · ToF LiDAR Experts in Korea</title>
+<meta name="description" content="Dmension은 Aeva와 MicroVision의 국내 유통사로, FMCW 4D LiDAR와 ToF LiDAR 기술과 제품을 소개합니다.">
 <link rel="icon" href="favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">
@@ -40,12 +40,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <header>
   <div class="logo">
-    <img src="images/Dmension_logo.png" alt="Dmension - AEVA's Distributor">
+    <img src="images/Dmension_logo.png" alt="Dmension - Aeva · MicroVision Distributor">
   </div>
   <button class="nav-toggle" aria-label="메뉴 열기" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
   <nav id="nav">
     <a href="index.html" class="active">Home</a>
-    <a href="products.html">Products</a>
+    <div class="nav-dropdown">
+      <a href="products.html">Products</a>
+      <button type="button" class="nav-sub-toggle" aria-label="제품 메뉴 펼치기" aria-expanded="false"></button>
+      <div class="nav-submenu">
+        <div class="nav-col">
+          <span class="nav-group">Aeva · FMCW</span>
+          <a href="products.html#atlas">Atlas™</a>
+          <a href="products.html#atlas-ultra">Atlas™ Ultra</a>
+          <a href="products.html#eve-1">Eve™ 1</a>
+        </div>
+        <div class="nav-col">
+          <span class="nav-group">MicroVision · ToF</span>
+          <a href="products-microvision.html#movia">MOVIA™ Series</a>
+          <a href="products-microvision.html#iris">IRIS</a>
+          <a href="products-microvision.html#halo">HALO</a>
+        </div>
+      </div>
+    </div>
     <a href="media.html">Media</a>
     <a href="features.html">Features</a>
     <a href="https://scenes.aeva.com/" target="_blank" rel="noopener">Aevascenes</a>
@@ -55,11 +72,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <section class="hero">
   <div class="hero-content">
-    <span class="eyebrow">Aeva Official Distributor · Korea</span>
-    <h1>Sharper Vision,<br>Smarter Solutions:<br><span>FMCW LiDAR</span> Experts in Korea</h1>
-    <p>Dmension은 Aeva의 공식 국내 유통사로, 차세대 FMCW 4D LiDAR 기술과 제품을 소개하고 다양한 산업군에 적합한 활용 사례를 발굴합니다.</p>
+    <span class="eyebrow">Aeva · MicroVision Authorized Distributor · Korea</span>
+    <h1>Sharper Vision,<br>Smarter Solutions:<br><span>LiDAR</span> Experts in Korea</h1>
+    <p>Dmension은 Aeva와 MicroVision의 국내 인증 유통사로, FMCW 4D LiDAR부터 ToF LiDAR까지 용도에 맞는 라이다 기술과 제품을 소개하고 다양한 산업군에 적합한 활용 사례를 발굴합니다.</p>
     <div class="hero-actions">
-      <a class="cta-btn" href="products.html">제품 보러가기 +</a>
+      <a class="cta-btn" href="products.html">Aeva 제품 보기 +</a>
+      <a class="cta-btn" href="products-microvision.html">MicroVision 제품 보기 +</a>
       <a class="btn-ghost" href="contact.html?ref=home">문의하기</a>
     </div>
   </div>
@@ -68,11 +86,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <section class="about" id="about">
   <div class="section-head">
-    <span class="section-tag">FMCW LiDAR Technology</span>
-    <h2>빛의 반사를 너머, 주파수 변화를 읽는 라이다</h2>
+    <span class="section-tag">FMCW · ToF LiDAR Technology</span>
+    <h2>FMCW와 ToF,<br>두 방식의 라이다를 한 곳에서</h2>
   </div>
 
   <div class="about-copy">
+    <h3>FMCW 4D LiDAR · Aeva</h3>
     <p><strong>Aeva의 FMCW 4D 라이다</strong>는 "주파수 변조 연속파(Frequency Modulated Continuous Wave)" 기술을 사용하며 빛의 반사 시간을 측정하는 기존 라이다(ToF 방식)와는 달리 <u>빛의 주파수 변화를 이용해 거리와 속도를 동시에 측정</u>합니다. 이 기술은 특히 <strong>자율주행차량, 드론, 보안, 군사 분야</strong>에서 차세대 LiDAR 기술로 주목 받고 있습니다.</p>
 
     <ul class="about-list">
@@ -81,35 +100,62 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <li><strong>간섭 방지</strong> : 여러 라이다가 함께 작동하거나 기상 악천후에도 신호 간섭이 적음</li>
     </ul>
 
-    <p>Aeva의 공식 유통사인 Dmension은 Aeva의 우수한 FMCW 4D LiDAR 기술과 제품을 국내에 소개하고 다양한 산업군에 적합한 Use-case 발굴을 위해 노력하고 있습니다.</p>
+    <h3>ToF LiDAR · MicroVision</h3>
+    <p><strong>MicroVision의 ToF 라이다</strong>는 레이저 펄스가 물체에 반사되어 돌아오는 <u>빛의 비행 시간(Time-of-Flight)을 측정해 거리를 계산</u>하는 방식으로, 검증된 기술을 바탕으로 <strong>산업 자동화, 물류, 드론, 자동차</strong> 등 다양한 분야에서 폭넓게 활용되고 있습니다.</p>
+
+    <ul class="about-list">
+      <li><strong>MOVIA™</strong> : 움직이는 부품이 없는 솔리드스테이트 단거리 라이다로, 최대 180° 광시야각과 온보드 인지 소프트웨어 제공</li>
+      <li><strong>IRIS</strong> : 1550nm 레이저 기반의 자동차 등급 장거리 라이다로, 최대 280m 탐지 및 120° 수평 시야각</li>
+      <li><strong>HALO</strong> : 두께 25mm의 초박형 설계에 최대 312m 장거리 탐지와 저전력(약 20W)을 갖춘 라이다</li>
+    </ul>
+
+    <p>Dmension은 Aeva의 FMCW 4D LiDAR와 MicroVision의 ToF LiDAR를 함께 공급하여, 고객의 활용 환경과 요구 성능에 가장 적합한 라이다를 제안하고 다양한 산업군의 Use-case 발굴을 위해 노력하고 있습니다.</p>
   </div>
 
-  <div class="about-carousel">
-    <div class="carousel-track" id="about-carousel-track">
-      <div class="carousel-slide">
-        <img src="images/atlas-1.png" alt="Atlas">
-      </div>
-      <div class="carousel-slide">
-        <img src="images/atlas-ultra-1.png" alt="Atlas Ultra">
-      </div>
-      <div class="carousel-slide">
-        <img src="images/eve-1-1.png" alt="Eve 1">
+  <div class="lineup">
+    <div class="lineup-row">
+      <h3 class="lineup-brand">Aeva <span>FMCW 4D LiDAR</span></h3>
+      <div class="lineup-track">
+        <a class="lineup-card" href="products.html#atlas">
+          <div class="lineup-image"><img src="images/atlas-1.png" alt="Atlas" loading="lazy"></div>
+          <span class="lineup-name">Atlas™</span>
+        </a>
+        <a class="lineup-card" href="products.html#atlas-ultra">
+          <div class="lineup-image"><img src="images/atlas-ultra-1.png" alt="Atlas Ultra" loading="lazy"></div>
+          <span class="lineup-name">Atlas™ Ultra</span>
+        </a>
+        <a class="lineup-card" href="products.html#eve-1">
+          <div class="lineup-image"><img src="images/eve-1-1.png" alt="Eve 1" loading="lazy"></div>
+          <span class="lineup-name">Eve™ 1</span>
+        </a>
       </div>
     </div>
-    <div class="carousel-dots" id="about-carousel-dots">
-      <button type="button" class="dot active" data-index="0" aria-label="Atlas 이미지 보기"></button>
-      <button type="button" class="dot" data-index="1" aria-label="Atlas Ultra 이미지 보기"></button>
-      <button type="button" class="dot" data-index="2" aria-label="Eve 1 이미지 보기"></button>
+    <div class="lineup-row">
+      <h3 class="lineup-brand">MicroVision <span>ToF LiDAR</span></h3>
+      <div class="lineup-track">
+        <a class="lineup-card" href="products-microvision.html#movia">
+          <div class="lineup-image"><img src="images/movia-l-1.png" alt="MOVIA L" loading="lazy"></div>
+          <span class="lineup-name">MOVIA™ Series</span>
+        </a>
+        <a class="lineup-card" href="products-microvision.html#iris">
+          <div class="lineup-image"><img src="images/iris-1.png" alt="IRIS" loading="lazy"></div>
+          <span class="lineup-name">IRIS</span>
+        </a>
+        <a class="lineup-card" href="products-microvision.html#halo">
+          <div class="lineup-image"><img src="images/halo-1.png" alt="HALO" loading="lazy"></div>
+          <span class="lineup-name">HALO</span>
+        </a>
+      </div>
     </div>
   </div>
-
   <div class="about-cta">
-    <a class="cta-btn" href="products.html">제품 보러가기 +</a>
+    <a class="cta-btn" href="products.html">Aeva 제품 보기 +</a>
+    <a class="cta-btn" href="products-microvision.html">MicroVision 제품 보기 +</a>
   </div>
 </section>
 
 <footer>
-  <div class="logo"><img src="images/Dmension_logo_light.png" alt="Dmension"></div>
+  <div class="logo"><img src="images/Dmension_logo.png" alt="Dmension"></div>
   <div class="copy">Copyright © 2026 Dmension Inc. All rights reserved.</div>
 </footer>
 
