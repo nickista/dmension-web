@@ -69,7 +69,7 @@
   .nav-dropdown:focus-within .nav-submenu,
   .nav-dropdown.open .nav-submenu{opacity:1;visibility:visible;transform:translate(-50%,0);}
   .nav-col{display:flex;flex-direction:column;gap:12px;min-width:150px;}
-  .nav-group{color:var(--muted);font-size:12px;font-weight:600;white-space:nowrap;margin-bottom:2px;}
+  .nav-group{color:var(--ink);font-size:12px;font-weight:700;white-space:nowrap;margin-bottom:2px;}
   nav .nav-submenu a{color:var(--ink);font-size:14px;white-space:nowrap;padding:0;}
   nav .nav-submenu a:hover{color:var(--accent);}
   /* 드롭다운 안 구분선 + 외부 링크(새 탭) 표시 */
