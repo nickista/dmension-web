@@ -128,7 +128,7 @@ if (productSwitchers.length) {
   // products.html 안에서 메뉴를 다시 누른 경우(같은 해시 포함)에도 탭이 바뀌도록 직접 처리
   document.querySelectorAll('.nav-submenu a').forEach((link) => {
     link.addEventListener('click', (e) => {
-      if (link.pathname !== window.location.pathname) return;
+      if (link.origin !== window.location.origin || link.pathname !== window.location.pathname) return;
       e.preventDefault();
       history.replaceState(null, '', link.hash);
       document.getElementById('nav')?.classList.remove('open');
@@ -144,7 +144,7 @@ if (productSwitchers.length) {
   });
 }
 
-// 제품군 모델 사진 자동 전환 (MOVIA™ L → Pro → Air Plus). 마우스를 올리면 잠시 멈춤
+// 제품군 모델 사진 자동 전환 (MOVIA™ L → Pro → Air). 마우스를 올리면 잠시 멈춤
 document.querySelectorAll('.media-rotator').forEach((rotator) => {
   const images = rotator.querySelectorAll('img');
   const caption = rotator.querySelector('.media-caption');
@@ -181,6 +181,47 @@ document.querySelectorAll('.nav-dropdown').forEach((dropdown) => {
     toggle.setAttribute('aria-expanded', 'false');
   });
 });
+
+// Media / Features 페이지의 브랜드 탭 (Aeva | MicroVision)
+// media.html#microvision 처럼 해시로 바로 열 수 있고, 탭을 누르면 주소의 해시도 바뀐다
+const brandTabs = document.querySelectorAll('.brand-tab');
+
+if (brandTabs.length) {
+  const brandPanels = document.querySelectorAll('.brand-panel');
+
+  const showBrand = (brand) => {
+    const exists = Array.from(brandTabs).some((tab) => tab.dataset.brand === brand);
+    if (!exists) return false;
+    brandTabs.forEach((tab) => {
+      const on = tab.dataset.brand === brand;
+      tab.classList.toggle('active', on);
+      tab.setAttribute('aria-selected', String(on));
+    });
+    brandPanels.forEach((panel) => {
+      const on = panel.dataset.brand === brand;
+      panel.classList.toggle('active', on);
+      panel.hidden = !on;
+    });
+    return true;
+  };
+
+  brandTabs.forEach((tab) => {
+    tab.addEventListener('click', (e) => {
+      e.preventDefault();
+      const brand = tab.dataset.brand;
+      if (tab.classList.contains('active')) return;
+      showBrand(brand);
+      history.replaceState(null, '', `#${brand}`);
+      if (typeof gtag === 'function') {
+        gtag('event', 'select_brand', { brand, page: window.location.pathname });
+      }
+    });
+  });
+
+  const showBrandFromHash = () => showBrand(decodeURIComponent(window.location.hash.slice(1)));
+  showBrandFromHash();
+  window.addEventListener('hashchange', showBrandFromHash);
+}
 
 // 폼은 Netlify가 처리하도록 네이티브 POST로 제출한다.
 // (AJAX 제출은 Netlify reCAPTCHA와 호환되지 않아 제거함 — 제출 성공 시

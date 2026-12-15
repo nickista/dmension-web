@@ -72,6 +72,9 @@
   .nav-group{color:var(--muted);font-size:12px;font-weight:600;white-space:nowrap;margin-bottom:2px;}
   nav .nav-submenu a{color:var(--ink);font-size:14px;white-space:nowrap;padding:0;}
   nav .nav-submenu a:hover{color:var(--accent);}
+  /* 드롭다운 안 구분선 + 외부 링크(새 탭) 표시 */
+  .nav-sep{display:block;height:1px;background:var(--line-soft);margin:2px 0;}
+  .ext-mark{margin-left:4px;font-size:0.85em;color:var(--muted);}
   .cta-btn{
     display:inline-block;
     background:var(--ink);color:#fff;font-weight:600;font-size:14px;
@@ -136,6 +139,18 @@
   }
   .page-hero h1 span{color:inherit;}
   .page-hero p{font-size:1.05rem;color:var(--muted);max-width:620px;line-height:1.75;margin:0;}
+
+  /* 브랜드 탭 (Media / Features 페이지: Aeva | MicroVision) */
+  .page-hero.has-brand-tabs{padding-bottom:0;}
+  .brand-tabs{display:flex;gap:32px;margin-top:48px;}
+  .brand-tab{
+    border-bottom:2px solid transparent;padding:14px 0;
+    color:var(--muted);font-weight:500;font-size:16px;
+    transition:color .2s ease, border-color .2s ease;
+  }
+  .brand-tab:hover{color:var(--ink);}
+  .brand-tab.active{color:var(--ink);font-weight:600;border-bottom-color:var(--ink);}
+  .brand-panel[hidden]{display:none;}
 
   /* ---------- Section shell ---------- */
   section{padding:120px 5vw;}
@@ -207,6 +222,8 @@
     position:relative;width:100%;aspect-ratio:4/3;
     background:var(--bg-alt);border-radius:var(--radius);
   }
+  /* MicroVision 페이지: 이미지 카드를 2/3 크기로, 칸 가운데 정렬 */
+  .switcher-media-compact{width:66.667%;justify-self:center;}
   .switcher-media-item{
     position:absolute;inset:0;opacity:0;transition:opacity .35s ease;
   }
@@ -286,6 +303,18 @@
     display:flex;align-items:center;justify-content:center;
     font-size:16px;padding-left:3px;box-sizing:border-box;
   }
+  /* 영상이 아직 없는 자리 (MicroVision) */
+  .media-card.is-placeholder .media-thumb{background:var(--line-soft);}
+  .media-card.is-placeholder .play-icon{background:rgba(0,0,0,0.18);}
+  .thumb-note{position:absolute;left:0;right:0;bottom:14px;text-align:center;color:var(--muted);font-size:12px;font-weight:500;}
+  .media-more{margin-top:40px;}
+  /* Media(Aeva 탭) 하단 Aevascenes 안내 */
+  .media-banner{
+    margin-top:40px;padding:28px 32px;border-radius:var(--radius);background:var(--bg-alt);
+    display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  }
+  .media-banner h3{margin:0 0 6px;font-size:1.1rem;font-weight:700;color:var(--ink);}
+  .media-banner p{margin:0;color:var(--muted);font-size:0.95rem;line-height:1.6;max-width:560px;}
   .media-card h3{margin:0;padding:16px 18px;font-size:0.98rem;font-weight:600;color:var(--ink);line-height:1.4;}
 
   /* ---------- Contact ---------- */
